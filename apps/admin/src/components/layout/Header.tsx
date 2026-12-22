@@ -51,7 +51,7 @@ export default function Header() {
 
   const handleLogout = () => {
     setShowProfile(false);
-    navigate("/login");
+    navigate("/");
   };
 
   return (
