@@ -1,0 +1,10 @@
+{
+  "buildCommand": "npm run build --prefix apps/admin",
+  "outputDirectory": "apps/admin/dist",
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}
